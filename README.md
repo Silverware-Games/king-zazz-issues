@@ -69,6 +69,11 @@ The backend should be the source of truth for daily results:
 - Support shareable friend challenge links.
 - Avoid exposing the full answer path before the player completes the challenge.
 
+## Repos
+
+- Public design and issue tracker: https://github.com/Silverware-Games/king-zazz-issues
+- Prototype implementation repo: https://github.com/michaelplzno/KingZazz
+
 ## Public Tracker
 
 This repo is the public design and issue tracker for the project. Implementation work can happen in the game prototype repo, while this repo stays focused on design clarity, milestone planning, and public progress tracking.
