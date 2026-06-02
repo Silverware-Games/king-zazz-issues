@@ -27,7 +27,8 @@ Replace the current random-flight guessing prototype with a deterministic algori
 - Space shapes mapped to commands for the current challenge.
 - A prediction phase where the player selects Matchy's future tile.
 - Daily seed generation so all players can play the same puzzle.
-- Share links for friend challenges.
+- Backend validation so submitted scores cannot be trusted only from the client.
+- Daily leaderboard, streak tracking, and friend challenge sharing.
 
 ## Initial Command Vocabulary
 
@@ -56,6 +57,17 @@ Each daily challenge should be generated from a seed:
 - Correct answer path
 
 The same seed must always produce the same puzzle.
+
+## Backend Goals
+
+The backend should be the source of truth for daily results:
+
+- Validate submitted guesses against the daily seed.
+- Store daily score, completion time, guesses, and win/loss result.
+- Maintain global daily leaderboards.
+- Track player streaks.
+- Support shareable friend challenge links.
+- Avoid exposing the full answer path before the player completes the challenge.
 
 ## Public Tracker
 
