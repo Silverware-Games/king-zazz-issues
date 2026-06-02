@@ -72,8 +72,8 @@ The backend should be the source of truth for daily results:
 ## Repos
 
 - Public design and issue tracker: https://github.com/Silverware-Games/king-zazz-issues
-- Prototype implementation repo: https://github.com/michaelplzno/KingZazz
+- Private implementation repo: https://github.com/Silverware-Games/KingZazz.com
 
 ## Public Tracker
 
-This repo is the public design and issue tracker for the project. Implementation work can happen in the game prototype repo, while this repo stays focused on design clarity, milestone planning, and public progress tracking.
+This repo is the public design and issue tracker for the project. Implementation work happens in the private implementation repo, while this repo stays focused on design clarity, milestone planning, and public progress tracking.
